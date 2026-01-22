@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Kristine & Vincent | Wedding Ceremony</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Sonner Toast -->
+  <script src="https://unpkg.com/sonner@latest/dist/sonner.umd.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/sonner@latest/dist/style.css" />
+
+  <style>
+    :root {
+      --red: #8B0000;
+      --gold: #D4AF37;
+      --cream: #FFF8EE;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    .fade-in {
+      animation: fadeIn 1.2s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-white text-gray-800">
+
+  <!-- HERO -->
+  <section class="h-screen bg-cover bg-center relative flex items-center justify-center text-center"
+    style="background-image:url('1.jpg');">
+    <div class="absolute inset-0 bg-black/50"></div>
+
+    <div class="relative z-10 text-white px-6 fade-in">
+      <h1 class="text-5xl md:text-7xl mb-4 text-[var(--gold)]">
+        Kristine & Vincent
+      </h1>
+      <p class="text-xl md:text-2xl mb-6">A Cathedral Wedding Celebration</p>
+
+      <div class="flex flex-col md:flex-row gap-4 justify-center mb-8">
+        <span>December 24, 2026</span>
+        <span>Cathedral Gaston Park</span>
+      </div>
+
+      <a href="#rsvp"
+        class="inline-block bg-[var(--red)] px-8 py-3 rounded text-white hover:bg-[var(--gold)] hover:text-black transition">
+        RSVP Now
+      </a>
+    </div>
+  </section>
+
+  <!-- LOVE STORY -->
+  <section class="py-20 bg-[var(--cream)]">
+    <div class="max-w-5xl mx-auto px-6 fade-in">
+      <h2 class="text-4xl text-center text-[var(--red)] mb-10">Our Love Story</h2>
+
+      <div class="bg-white p-8 rounded shadow-lg hover:shadow-xl transition">
+        <p class="text-lg leading-relaxed">
+          Kristine and Vincent met in 2020, when fate quietly brought their paths
+          together. What began as a simple conversation grew into a profound
+          friendship, strengthened by love, faith, and shared dreams. Through
+          every season, they discovered that together was always where they
+          belonged.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-6 fade-in">
+      <h2 class="text-4xl text-center text-[var(--red)] mb-12">
+        Wedding Day Timeline
+      </h2>
+
+      <div class="relative border-l-2 border-[var(--gold)] pl-8 space-y-10">
+        <!-- Timeline Items -->
+        <div class="relative">
+          <div class="absolute -left-3 top-0 w-6 h-6 rounded-full bg-[var(--red)]"></div>
+          <h3 class="text-xl font-semibold">3:30 PM</h3>
+          <p class="text-gray-600">Guest Arrival</p>
+        </div>
+        <div class="relative">
+          <div class="absolute -left-3 top-0 w-6 h-6 rounded-full bg-[var(--red)]"></div>
+          <h3 class="text-xl font-semibold">4:00 PM</h3>
+          <p class="text-gray-600">Wedding Ceremony</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold">5:00 PM</h3>
+          <p class="text-gray-600">Cocktail Hour</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold">6:30 PM</h3>
+          <p class="text-gray-600">Reception</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold">8:00 PM</h3>
+          <p class="text-gray-600">First Dance</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold">10:00 PM</h3>
+          <p class="text-gray-600">Farewell</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="py-20 bg-[var(--cream)]">
+    <h2 class="text-4xl text-center text-[var(--red)] mb-10">Photo Gallery</h2>
+
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 px-6 fade-in">
+      <img class="rounded shadow-lg hover:scale-110 transition duration-500" src="11.jpg" alt="Photo 1">
+      <img class="rounded shadow-lg hover:scale-110 transition duration-500" src="https://images.pexels.com/photos/256737/pexels-photo-256737.jpeg" alt="Photo 2">
+      <img class="rounded shadow-lg hover:scale-110 transition duration-500" src="1.jpg" alt="Photo 3">
+      <img class="rounded shadow-lg hover:scale-110 transition duration-500" src="1111.jpg" alt="Photo 4">
+      <img class="rounded shadow-lg hover:scale-110 transition duration-500" src="https://images.pexels.com/photos/265856/pexels-photo-265856.jpeg" alt="Photo 5">
+      <img class="rounded shadow-lg hover:scale-110 transition duration-500" src="665.jpg" alt="Photo 6">
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section id="rsvp" class="py-20 bg-white">
+    <div class="max-w-xl mx-auto px-6 fade-in">
+      <h2 class="text-4xl text-center text-[var(--red)] mb-8">RSVP</h2>
+
+      <form id="rsvpForm" class="space-y-4">
+        <input required placeholder="Full Name" class="w-full border p-3 rounded">
+        <input required type="email" placeholder="Email Address" class="w-full border p-3 rounded">
+        <input type="number" min="1" placeholder="Number of Guests" class="w-full border p-3 rounded">
+        <textarea placeholder="Dietary Notes" class="w-full border p-3 rounded"></textarea>
+
+        <button type="submit" class="w-full bg-[var(--red)] text-white py-3 rounded hover:bg-[var(--gold)] hover:text-black transition">
+          Submit RSVP
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- VENUE -->
+  <section class="py-20 bg-[var(--cream)] text-center">
+    <h2 class="text-4xl text-[var(--red)] mb-4">Venue & Directions</h2>
+    <p class="mb-6">Cathedral Gaston Park</p>
+
+    <a href="https://www.google.com/maps" target="_blank" class="inline-block border border-[var(--red)] px-6 py-3 rounded hover:bg-[var(--red)] hover:text-white transition">
+      View Map & Directions
+    </a>
+  </section>
+
+  <!-- GUEST MESSAGES -->
+  <section class="py-20 bg-white">
+    <div class="max-w-xl mx-auto px-6 fade-in">
+      <h2 class="text-4xl text-center text-[var(--red)] mb-6">Leave a Message</h2>
+
+      <textarea id="message" placeholder="Your wishes and blessings..." class="w-full border p-3 rounded"></textarea>
+
+      <button type="button" onclick="sendMessage()" class="mt-4 w-full bg-[var(--red)] text-white py-3 rounded hover:bg-[var(--gold)] hover:text-black transition">
+        Send Message
+      </button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-8 bg-[var(--red)] text-white text-center">
+    <p class="text-lg">Kristine & Vincent · December 24, 2026</p>
+    <p class="text-sm text-[var(--gold)]">Cathedral Gaston Park</p>
+  </footer>
+
+  <script>
+    const toaster = window.sonner.toast;
+
+    // RSVP form submission
+    document.getElementById("rsvpForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      localStorage.setItem("rsvp", "submitted");
+      toaster.success("RSVP submitted successfully");
+      this.reset();
+    });
+
+    // Guest message submission
+    function sendMessage() {
+      const msg = document.getElementById("message").value.trim();
+      if(msg === "") {
+        toaster.error("Please enter a message");
+        return;
+      }
+      localStorage.setItem("guestMessage", msg);
+      toaster.success("Message sent with love");
+      document.getElementById("message").value = "";
+    }
+  </script>
+
+</body>
+</html>
